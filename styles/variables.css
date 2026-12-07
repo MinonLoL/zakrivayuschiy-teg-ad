@@ -1,1 +1,39 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+﻿:root {
+  --main-font: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --accent-font: 'PressStart2P', 'Courier New', monospace;
+
+  --text-weight: 410;
+  --title-weight: 785;
+
+  --text-size: 1.125rem;
+  --title-size: 1.125rem;
+  --text-line-height: 1.1667;
+  --title-line-height: 1.2111;
+  --button-text-size: 0.875rem;
+  --label-size: 0.875rem;
+
+  --text-color: #000;
+  --accent-color: #000;
+  --background-color: #fff;
+  --button-text-color: #fff;
+  --label-stroke-color: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #f00;
+
+  --content-width: clamp(23.4375rem, 100%, 43.75rem);
+  --header-height: clamp(20.4375rem, 19.53rem + 3.85vw, 23rem);
+  --header-title-size: clamp(3.0625rem, 2.71rem + 1.5vw, 4.0625rem);
+  --header-subtitle-size: clamp(0.875rem, 0.677rem + 0.845vw, 1.4375rem);
+
+  --like-button-width: 8.125rem;
+  --button-height: 2.375rem;
+  --icon-size: 1.6875rem;
+  --save-icon-size: 1.3125rem;
+  --save-button-width: 20.9375rem;
+  --save-button-height: 3.4375rem;
+
+  --page-gradient:
+    repeating-linear-gradient(90deg, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(180deg, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+}
